@@ -1,0 +1,187 @@
+body {
+    background-color: #f9f9f9;
+    font-family: 'Poppins', sans-serif;
+}
+
+.app-container {
+    max-width: 420px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 0px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.header {
+    color: black;
+    padding: 1rem;
+}
+
+.text-red {
+    color: #FF4D4D;
+}
+
+.profile-card {
+    background: linear-gradient(90deg, #ff4d4d, #cf1704);
+    border-radius: 15px;
+    color: #fff;
+}
+
+.profile-card img {
+    object-fit: cover;
+}
+
+.profile-card:hover {
+    transform: scale(1.02);
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+  
+
+/* .footer-menu {
+    display: flex;
+    justify-content: space-around;
+    padding: 1rem;
+    border-top: 1px solid #eee;
+    background-color: white;
+} */
+  
+/* Pastikan indikator terlihat dan posisinya di bawah */
+.p-carousel-indicators {
+    display: flex !important;
+    justify-content: center;
+    margin-top: 1rem;
+    gap: 8px;
+  }
+  
+  .p-carousel-indicator button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    background-color: #ccc;
+    transition: all 0.3s ease;
+  }
+  
+  .p-carousel-indicator.p-highlight button {
+    background-color: #ff3b30; /* merah seperti di contoh */
+    transform: scale(1.2);
+  }
+  
+  /* Supaya indikator tidak terpotong */
+  .p-carousel-content {
+    overflow: visible !important;
+  }
+
+  /* .footer-menu-container {
+    position: fixed;
+    bottom: 0;
+    left: 26%;
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding: 0.3rem 0;
+    z-index: 10;
+  } */
+
+  .footer-menu-container {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding: 0.3rem 0;
+    z-index: 10;
+    border-radius: 20px 20px 0 0; /* opsional, biar smooth di atas */
+  }
+  
+  
+  .footer-item {
+    text-align: center;
+    color: #aaa;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+  }
+  
+  .footer-item.active {
+    color: #ff3b30;
+    font-weight: 600;
+  }
+  
+  .footer-btn {
+    color: #aaa !important;
+    border: none !important;
+    background: none !important;
+    box-shadow: none !important;
+    font-size: 1.3rem;
+    transition: all 0.3s ease;
+  }
+  
+  .footer-item.active .footer-btn {
+    color: #ff3b30 !important;
+  }
+
+  .footer-item.active .checkout-btn {
+    color: #ffffff !important;
+  }
+  
+  /* Tombol tengah (Check Out) */
+  .footer-checkout {
+    margin-top: -35px;
+  }
+  
+  .checkout-btn {
+    width: 70px !important;
+    height: 70px !important;
+    border-radius: 50% !important;
+    border: none !important;
+    font-size: 1.6rem !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+  }
+  
+  /* Tidak aktif: abu-abu, ikon putih */
+  .checkout-btn {
+    background-color: #cccccc !important;
+    color: #ffffff !important;
+  }
+  
+  /* Aktif: merah, ikon putih */
+  .checkout-btn.active {
+    background-color: #ff3b30 !important;
+    color: #ffffff !important;
+    box-shadow: 0px 6px 20px rgba(255, 59, 48, 0.4) !important;
+  }
+  
+  /* Hover hanya saat aktif */
+  .checkout-btn.active:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 8px 22px rgba(255, 59, 48, 0.6) !important;
+  }
+  
+  .footer-checkout .footer-label {
+    color: #ff3b30;
+    font-weight: 600;
+    margin-top: 6px;
+  }
+  
+  .footer-label {
+    margin-top: -5px;
+    font-size: 0.9rem;
+  }
+  
+  
+  
+  
